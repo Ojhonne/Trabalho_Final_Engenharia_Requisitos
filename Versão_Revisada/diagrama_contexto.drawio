@@ -1,0 +1,179 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="HkGL2eJnkFmmSmFG5eWF">
+    <mxGraphModel dx="2715" dy="2237" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="11RY_o0cAV2nSvBpVyZo-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="640" width="810" x="-810" y="-1110" as="geometry" />
+        </mxCell>
+        <mxCell id="rAyhNh54NPuuVbfGLIbq-14" parent="11RY_o0cAV2nSvBpVyZo-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="630.1068883610451" width="630.1068883610451" x="111.1104513064133" as="geometry" />
+        </mxCell>
+        <mxCell id="i-CAtmoZVZbtoMHdJ8Cb-2" parent="11RY_o0cAV2nSvBpVyZo-1" style="shape=actor;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="43.96946564885496" width="28.859857482185273" x="180.85510688836104" y="378.13740458015263" as="geometry" />
+        </mxCell>
+        <mxCell id="i-CAtmoZVZbtoMHdJ8Cb-3" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Controlador&lt;br&gt;da&lt;br&gt;missão" vertex="1">
+          <mxGeometry height="29.31297709923664" width="57.719714964370546" x="166.4251781472684" y="440.67175572519085" as="geometry" />
+        </mxCell>
+        <mxCell id="i-CAtmoZVZbtoMHdJ8Cb-4" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.6609" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.7624703087886" y="421.1297709923664" />
+            </Array>
+            <mxPoint x="252.04275534441805" y="421.1297709923664" as="sourcePoint" />
+            <mxPoint x="357.8622327790974" y="421.1297709923664" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i-CAtmoZVZbtoMHdJ8Cb-5" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Robô" vertex="1">
+          <mxGeometry height="29.31297709923664" width="57.719714964370546" x="397.30403800475057" y="431.87786259541986" as="geometry" />
+        </mxCell>
+        <mxCell id="i-CAtmoZVZbtoMHdJ8Cb-10" parent="11RY_o0cAV2nSvBpVyZo-1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/carbon-icons/1/Drone.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="52.909738717339664" width="52.909738717339664" x="399.70902612826603" y="555.9694656488549" as="geometry" />
+        </mxCell>
+        <mxCell id="rAyhNh54NPuuVbfGLIbq-5" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="417.3327790973872" y="351.75572519083966" as="sourcePoint" />
+            <mxPoint x="417.3327790973872" y="273.587786259542" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i-CAtmoZVZbtoMHdJ8Cb-11" parent="11RY_o0cAV2nSvBpVyZo-1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/font-awesome/1/Robot.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="52.909738717339664" width="66.13717339667458" x="393.1001187648456" y="373.25190839694653" as="geometry" />
+        </mxCell>
+        <mxCell id="i-CAtmoZVZbtoMHdJ8Cb-12" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Drone" vertex="1">
+          <mxGeometry height="29.31297709923664" width="57.719714964370546" x="397.30403800475057" y="604.824427480916" as="geometry" />
+        </mxCell>
+        <mxCell id="i-CAtmoZVZbtoMHdJ8Cb-15" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" source="i-CAtmoZVZbtoMHdJ8Cb-10" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="425.6732779097387" y="529.587786259542" as="sourcePoint" />
+            <mxPoint x="425.6732779097387" y="470.96183206106866" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-1" parent="11RY_o0cAV2nSvBpVyZo-1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/users/sensor.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="43.28978622327791" width="43.28978622327791" x="594.5130641330167" y="378.13740458015263" as="geometry" />
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-2" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="575.2731591448932" y="411.3587786259542" as="sourcePoint" />
+            <mxPoint x="479.07363420427555" y="411.3587786259542" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-3" parent="11RY_o0cAV2nSvBpVyZo-1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/users/sensor.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="43.28978622327791" width="43.28978622327791" x="404.5190023752969" y="210.0763358778626" as="geometry" />
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-4" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="439.6318289786223" y="275.5419847328244" as="sourcePoint" />
+            <mxPoint x="439.6318289786223" y="353.70992366412213" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-5" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Sensor&lt;br&gt;de&lt;br&gt;Persepção" vertex="1">
+          <mxGeometry height="29.31297709923664" width="57.719714964370546" x="587.2980997624703" y="431.87786259541986" as="geometry" />
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-6" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Sensor de&lt;br&gt;Bateria&amp;nbsp;" vertex="1">
+          <mxGeometry height="29.31297709923664" width="106.77185273159144" x="311.68646080760095" y="217.40458015267174" as="geometry" />
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-7" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.7091" as="geometry">
+            <Array as="points" />
+            <mxPoint x="359.78622327790976" y="399.6335877862595" as="sourcePoint" />
+            <mxPoint x="253.9667458432304" y="399.6335877862595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-8" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Lista de alvos" vertex="1">
+          <mxGeometry height="29.31297709923664" width="57.719714964370546" x="244.34679334916865" y="441.64885496183206" as="geometry" />
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-9" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Comandos de intervenção" vertex="1">
+          <mxGeometry height="29.31297709923664" width="57.719714964370546" x="302.0665083135392" y="441.64885496183206" as="geometry" />
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-10" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Notificações, Alertas, Log&amp;nbsp;&lt;div&gt;da Missão&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29.31297709923664" width="153.91923990498813" x="239.18087885985747" y="370.3206106870229" as="geometry" />
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-11" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Nível de bateria e recarga" vertex="1">
+          <mxGeometry height="29.31297709923664" width="90.89893111638955" x="316.987054631829" y="298.0152671755725" as="geometry" />
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-12" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Dados Topológicos" vertex="1">
+          <mxGeometry height="29.31297709923664" width="57.719714964370546" x="436.7458432304038" y="507.1145038167939" as="geometry" />
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-13" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Dados de Coleta / Obstáculos" vertex="1">
+          <mxGeometry height="29.31297709923664" width="95.24714964370547" x="479.56425178147265" y="421.1297709923664" as="geometry" />
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-15" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ajuste de Parametros do sensor" vertex="1">
+          <mxGeometry height="29.31297709923664" width="106.77185273159144" x="479.56425178147265" y="351.75572519083966" as="geometry" />
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-16" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="484.84560570071255" y="389.8625954198473" as="sourcePoint" />
+            <mxPoint x="581.0451306413302" y="389.8625954198473" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tj-rMoi6ulBoHASUvA-3-17" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Sinal de carga concluída" vertex="1">
+          <mxGeometry height="29.31297709923664" width="106.77185273159144" x="436.7458432304038" y="136.793893129771" as="geometry" />
+        </mxCell>
+        <mxCell id="iVe-OAyvqXkCb0IugoPG-2" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;O mundo do robô&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="29.31297709923664" width="116.8728028503563" x="367.9728028503563" y="9.770992366412214" as="geometry" />
+        </mxCell>
+        <mxCell id="hqcFOtYJjy2yQXbpehtq-1" parent="11RY_o0cAV2nSvBpVyZo-1" style="shape=actor;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="43.96946564885496" width="28.859857482185273" x="14.429928741092636" y="377.1603053435114" as="geometry" />
+        </mxCell>
+        <mxCell id="hqcFOtYJjy2yQXbpehtq-2" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Agrônomo&lt;br&gt;responsável&lt;br&gt;pela coleta&lt;br&gt;de dados" vertex="1">
+          <mxGeometry height="29.31297709923664" width="57.719714964370546" y="441.64885496183206" as="geometry" />
+        </mxCell>
+        <mxCell id="NS-lRB_jp0MSYTZ2-iyb-1" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.036;entryY=0.518;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="81.76959619952494" y="400.6106870229007" as="sourcePoint" />
+            <mxPoint x="158.61377672209036" y="400.4357862595419" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NS-lRB_jp0MSYTZ2-iyb-4" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.036;exitY=0.554;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="158.61377672209036" y="420.1165190839694" as="sourcePoint" />
+            <mxPoint x="81.76959619952494" y="420.1526717557252" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAyhNh54NPuuVbfGLIbq-1" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Contrato&lt;br&gt;a cumprir" vertex="1">
+          <mxGeometry height="29.31297709923664" width="57.719714964370546" x="90.42755344418052" y="370.3206106870229" as="geometry" />
+        </mxCell>
+        <mxCell id="rAyhNh54NPuuVbfGLIbq-3" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Dados da missão" vertex="1">
+          <mxGeometry height="29.31297709923664" width="57.719714964370546" x="93.31353919239905" y="422.1068702290076" as="geometry" />
+        </mxCell>
+        <mxCell id="rAyhNh54NPuuVbfGLIbq-6" parent="11RY_o0cAV2nSvBpVyZo-1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Essentials-2480/033_-_Empty_Battery-1267.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="43.28978622327791" width="43.28978622327791" x="404.5190023752969" y="58.62595419847328" as="geometry" />
+        </mxCell>
+        <mxCell id="rAyhNh54NPuuVbfGLIbq-8" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414.61995249406175" y="188.5801526717557" as="sourcePoint" />
+            <mxPoint x="414.61995249406175" y="110.41221374045801" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAyhNh54NPuuVbfGLIbq-9" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="436.9190023752969" y="112.36641221374046" as="sourcePoint" />
+            <mxPoint x="436.9190023752969" y="190.53435114503816" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAyhNh54NPuuVbfGLIbq-10" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Base de&lt;div&gt;recarga&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29.31297709923664" width="57.719714964370546" x="339.58432304038007" y="65.95419847328245" as="geometry" />
+        </mxCell>
+        <mxCell id="rAyhNh54NPuuVbfGLIbq-11" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Aviso de bateria baixa" vertex="1">
+          <mxGeometry height="29.31297709923664" width="95.24714964370547" x="316.01543942992873" y="136.793893129771" as="geometry" />
+        </mxCell>
+        <mxCell id="rAyhNh54NPuuVbfGLIbq-12" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Sinal para retormar missão" vertex="1">
+          <mxGeometry height="29.31297709923664" width="90.89893111638955" x="447.80878859857484" y="298.0152671755725" as="geometry" />
+        </mxCell>
+        <mxCell id="lsazIB0M6NeqeYgSUkZ8-1" parent="11RY_o0cAV2nSvBpVyZo-1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/phosphor-duotone/1/Plant.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="46.17577197149644" width="46.17577197149644" x="763.8242280285035" y="375.6946564885496" as="geometry" />
+        </mxCell>
+        <mxCell id="lsazIB0M6NeqeYgSUkZ8-6" edge="1" parent="11RY_o0cAV2nSvBpVyZo-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="652.2327790973872" y="399.6335877862595" as="sourcePoint" />
+            <mxPoint x="748.4323040380048" y="399.6335877862595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lsazIB0M6NeqeYgSUkZ8-8" parent="11RY_o0cAV2nSvBpVyZo-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Persepção de obstáculo" vertex="1">
+          <mxGeometry height="29.31297709923664" width="90.89893111638955" x="655.1187648456057" y="361.5267175572519" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
